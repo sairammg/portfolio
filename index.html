@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sairam Martínez — Portafolio</title>
+<meta name="claude:search" content="Portafolio personal interactivo de una creadora de estrategia de contenido con IA para redes sociales. Muestra quién es, cómo trabaja a distancia sus posts reales para marcas de salud y estética, esparcidos como un collage, y videos de las páginas web que desarrolló. Página clara en crema y durazno, con tarjetas pastel apiladas, tipografía serif y animaciones suaves.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<style>
+/* VOICE: cálida, clara, cercana — habla de tú.
+   IDEA: una mesa de trabajo luminosa con posts sueltos, como un moodboard de Instagram.
+   PICTURE: tu foto y tus piezas esparcidas, inclinadas, que flotan y se enderezan al tocarlas.
+   COLOUR and TYPE: crema #F8F2EB, tinta #2A1B12, durazno #F7B58A, azul pastel #BFD3FA, naranja #E57A3C solo de acento; Newsreader + Geist.
+   LAYOUT: hero con collage, promesa, objetivos, proceso en tarjetas apiladas, mesa de piezas, contacto. */
+:root{color-scheme:light;--bg:#F8F2EB;--bg2:#F1E8DE;--card:#FFF8F1;--ink:#2A1B12;--mute:#6E5444;--pe:#F7B58A;--bl:#BFD3FA;--or:#E57A3C;--ln:#E3D6C8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+.serif{font-family:Newsreader,Georgia,serif;font-weight:400}
+.band{padding:clamp(56px,8vw,120px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.015em;margin:0 0 12px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 28px;max-width:500px;font-size:17px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(5vw,18px);transition:background .4s,box-shadow .4s}
+.nav.s{background:rgba(248,242,235,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--ln)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;text-decoration:none}
+.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#F9C29C,#E57A3C);display:grid;place-items:center;color:#fff;font-weight:600;font-size:14px;overflow:hidden;box-shadow:0 0 0 2px #fff,0 0 0 3px #F7B58A}
+.brand .av{width:44px;height:44px;padding:2.5px;background:linear-gradient(45deg,#FEDA75,#FA7E1E 30%,#D62976 60%,#962FBF 85%,#4F5BD5);box-shadow:none}
+.av img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2.5px solid #fff;display:block;box-sizing:border-box}
+.nav nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;font-size:14px;color:var(--mute);padding:10px 12px;border-radius:999px;transition:color .2s,background .2s}
+.nav nav a:hover{color:var(--ink);background:rgba(42,27,18,.06)}
+.nav .cta{background:var(--ink);color:#FFF8F1}
+.lng{all:unset;box-sizing:border-box;cursor:pointer;min-width:44px;height:44px;padding:0 12px;border-radius:999px;border:1px solid rgba(42,27,18,.25);font-size:13px;font-weight:600;letter-spacing:.04em;display:inline-grid;place-items:center;color:var(--ink)}
+.lng:hover{background:rgba(42,27,18,.06)}
+.nav:not(.s) .lng{color:#FFF8F1;border-color:rgba(255,248,241,.5)}
+.nav nav a.igl{display:inline-grid!important;place-items:center;width:44px;height:44px;padding:0}
+.igi{flex:none;vertical-align:middle}
+.nav .cta:hover{background:#4A3527;color:#fff}
+@media(max-width:700px){.nav nav a:not(.cta){display:none}}
+
+.hero{position:relative;padding:120px max(5vw,18px) 70px;overflow:hidden;background:linear-gradient(90deg,rgba(28,16,4,.62),rgba(28,16,4,.3) 55%,rgba(28,16,4,.12)),#5A4415 url(assets/2df790946e289af85791944153a988b3.jpg) center/cover}
+.hero h1{color:#FFF8F1}.hero .lead{color:#F6E6D6}
+.hero .kick{background:rgba(255,248,241,.14);border-color:rgba(255,248,241,.35);color:#FFF8F1;backdrop-filter:blur(8px)}
+.hero .bp{background:#FFF8F1;color:var(--ink)}.hero .bp:hover{background:#fff}
+.hero .bo{background:rgba(255,248,241,.12);border-color:rgba(255,248,241,.7);color:#FFF8F1;backdrop-filter:blur(6px)}.hero .bo:hover{background:rgba(255,248,241,.24)}
+.nav:not(.s) .brand{color:#FFF8F1}.nav:not(.s) nav a:not(.cta){color:#F6E6D6}.nav:not(.s) nav a:not(.cta):hover{background:rgba(255,248,241,.12);color:#fff}
+.nav:not(.s) .cta{background:#FFF8F1;color:var(--ink)}
+.hero .glow{display:none}
+@media(max-width:860px){.hero{background-position:70% center}}
+.glow{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;animation:drift 20s ease-in-out infinite alternate}
+.g1{width:44vw;height:44vw;background:#FBD3B6;top:-14vw;right:-10vw;opacity:.8}
+.g2{width:30vw;height:30vw;background:#D9E4FB;bottom:-10vw;left:-8vw;opacity:.7;animation-duration:24s}
+@keyframes drift{to{transform:translate(-4vw,4vw) scale(1.1)}}
+.hg{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kick{display:inline-flex;gap:8px;align-items:center;padding:5px 14px 5px 5px;border-radius:999px;background:var(--card);border:1px solid var(--ln);font-size:14px;color:var(--mute)}
+.kick b{background:var(--pe);color:var(--ink);font-weight:500;padding:3px 10px;border-radius:999px}
+h1{font-size:clamp(44px,6.4vw,88px);line-height:.98;letter-spacing:-.025em;margin:22px 0 20px;text-wrap:balance}
+h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+h1 .w span{display:inline-block;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:520px;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:500;text-decoration:none;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.bp{background:var(--ink);color:#FFF8F1}.bp:hover{background:#4A3527}
+.bo{border:1px solid #CDBBAA;color:var(--ink);background:rgba(255,248,241,.6)}.bo:hover{background:var(--card)}
+
+.col{position:relative;height:clamp(480px,46vw,600px)}
+.fl{position:absolute;border-radius:10px;overflow:hidden;box-shadow:0 24px 50px rgba(74,45,25,.18);opacity:0;animation:pop .9s cubic-bezier(.2,.8,.2,1) forwards;transition:transform .5s}
+.fl img{width:100%;height:100%;object-fit:cover;display:block}
+.fl .in{width:100%;height:100%;animation:bob 6s ease-in-out infinite alternate}
+@keyframes pop{from{opacity:0;transform:translateY(40px) rotate(0) scale(.9)}to{opacity:1;transform:rotate(var(--r))}}
+@keyframes bob{to{transform:translateY(-10px)}}
+.me{width:46%;aspect-ratio:4/5;left:27%;top:8%;z-index:3;--r:-2deg;border-radius:12px}
+.me img{object-position:50% 28%}
+.tags{position:absolute;left:12px;bottom:14px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.tag{padding:6px 11px;border-radius:8px;background:rgba(255,248,241,.92);font-size:13px;opacity:0;transform:translateX(-12px);animation:tin .6s forwards}
+.tag:nth-child(1){animation-delay:1.3s}.tag:nth-child(2){animation-delay:1.45s;background:rgba(255,248,241,.75)}.tag:nth-child(3){animation-delay:1.6s;background:rgba(255,248,241,.55)}
+@keyframes tin{to{opacity:1;transform:none}}
+.p1{width:30%;aspect-ratio:4/5;left:0;top:0;--r:-8deg;animation-delay:.35s;z-index:2}
+.p2{width:30%;aspect-ratio:4/5;right:0;top:4%;--r:7deg;animation-delay:.5s;z-index:2}
+.p3{width:27%;aspect-ratio:4/5;left:4%;bottom:0;--r:5deg;animation-delay:.65s;z-index:4}
+.p4{width:27%;aspect-ratio:4/5;right:5%;bottom:2%;--r:-6deg;animation-delay:.8s;z-index:4}
+.pill{position:absolute;z-index:5;padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--ln);font-size:14px;box-shadow:0 10px 24px rgba(74,45,25,.1);opacity:0;animation:tin .6s forwards}
+.pa{left:38%;bottom:-2%;animation-delay:1.8s}
+.pb{right:30%;top:-2%;animation-delay:1.95s;background:var(--bl);border-color:var(--bl)}
+@media(max-width:860px){.hg{grid-template-columns:1fr}.col{height:min(118vw,560px)}}
+</style>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="av"><img src="assets/30d8dae44bc2b2dacfb79960c5a94660.jpg" alt=""></span>sairammg</a>
+  <nav aria-label="Secciones"><a href="#promesa" data-en="What I do">Qué hago</a><a href="#proceso" data-en="How I work">Cómo trabajo</a><a href="#trabajo" data-en="My work">Mis piezas</a><a href="#webs" data-en="Websites">Páginas web</a><button class="lng" id="lng" type="button" aria-label="Switch to English">EN</button><a class="igl" href="https://instagram.com/sairammg" aria-label="Instagram @sairammg"><svg class="igi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a><a class="cta" href="#contacto" data-en="Contact me">Escríbeme</a></nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="glow g1" aria-hidden="true"></div><div class="glow g2" aria-hidden="true"></div>
+  <div class="hg">
+    <div>
+      <span class="kick" data-en="&lt;b&gt;100% remote&lt;/b&gt;AI content strategy"><b>100% a distancia</b>Estrategia de contenido con IA</span>
+      <h1 class="serif" id="h1">Sairam Martínez Granados</h1>
+      <p class="lead" data-en="Content strategy, creative production and websites for health and aesthetics brands, built with AI and handled entirely online.">Estrategia de contenido, producción creativa y páginas web para marcas de salud y estética, hechas con IA y trabajadas en línea.</p>
+      <div class="btns">
+        <a class="btn bp" href="https://wa.me/528110094890"><span data-en="Book your audit">Agenda tu diagnóstico</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn bo" href="#trabajo" data-en="See my work">Ver mis piezas</a>
+      </div>
+    </div>
+    <div class="col" id="col">
+      <div class="fl p1" data-d="18"><div class="in"><img src="assets/a48c4b1d1477b1df1f59d429c0b2ff56.jpg" alt="Post para Govea: procedimientos más agendados"></div></div>
+      <div class="fl p2" data-d="24"><div class="in" style="animation-delay:-2s"><img src="assets/9535eb85d678eb9e012b650b6a6bd541.jpg" alt="Post para Allere: ¿Qué es el PDRN?"></div></div>
+      <div class="fl me" data-d="8"><div class="in" style="animation-delay:-1s"><img src="assets/f0f6767c4f1dc8394e8bb46d48218f3f.jpg" alt="Sairam Martínez con uniforme médico">
+        <div class="tags"><span class="tag" data-en="Medical student · UANL">Estudiante de Medicina · UANL</span><span class="tag" data-en="Full stack developer">Full stack developer</span><span class="tag" data-en="Content strategy">Estrategia de contenido</span></div></div></div>
+      <div class="fl p3" data-d="30"><div class="in" style="animation-delay:-3s"><img src="assets/17981e24583905f1ff2c25835d0cd74c.jpg" alt="Post para GLP Solutions: treinta días con GLP-1"></div></div>
+      <div class="fl p4" data-d="22"><div class="in" style="animation-delay:-4s"><img src="assets/49b348044448111b0583e4c3ad2287e2.jpg" alt="Post para Allere: Botox preventivo"></div></div>
+      <a class="pill pa" href="https://instagram.com/sairammg" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none"><svg class="igi" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@sairammg</a>
+      <span class="pill pb" data-en="+ followers with AI">+ seguidores con IA</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.mq{overflow:hidden;border-block:1px solid var(--ln);padding:16px 0;background:var(--card)}
+.mqt{display:flex;gap:12px;width:max-content;animation:mq 36s linear infinite}
+.mqt span{padding:7px 18px;border:1px solid #D8C6B5;border-radius:999px;font-size:17px;white-space:nowrap;color:var(--mute)}
+.mqt span:nth-child(3n+1){background:#FDE3D0;border-color:#FDE3D0;color:var(--ink)}
+.mqt span:nth-child(4n+2){background:#E3ECFC;border-color:#E3ECFC;color:var(--ink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="mqt" id="mqt"></div></div>
+
+<style>
+.pg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.qt{position:relative;background:var(--card);border-radius:14px;padding:clamp(28px,4vw,52px);box-shadow:0 30px 60px rgba(74,45,25,.1);display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px}
+.qm{font-size:110px;line-height:.75;color:var(--pe)}
+.big{font-size:clamp(26px,3vw,40px);line-height:1.2;margin:0}
+.big .wd{opacity:.18;transition:opacity .5s}
+.big .wd.on{opacity:1}
+.sig{grid-column:2;display:flex;align-items:center;gap:12px;margin-top:30px;font-size:14px;color:var(--mute)}
+.sig img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.sig b{color:var(--ink);display:block}
+.who h2{margin-bottom:16px}
+.who p{color:var(--mute);margin:0 0 18px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--ln);font-size:14px}
+@media(max-width:860px){.pg{grid-template-columns:1fr}.qt{grid-template-columns:1fr}.qm{font-size:80px}.sig{grid-column:1}}
+</style>
+<section class="band" id="promesa">
+  <div class="wrap pg">
+    <figure class="qt rv" style="margin:0">
+      <span class="qm serif" aria-hidden="true">“</span>
+      <div><p class="big serif" id="big">Te doy una estrategia de contenido a distancia que hará crecer tus seguidores, aplicando IA al mejor costo.</p></div>
+      <figcaption class="sig"><img src="assets/f0f6767c4f1dc8394e8bb46d48218f3f.jpg" alt=""><span data-en="&lt;b&gt;Sairam Martínez&lt;/b&gt;Founder of Orensy"><b>Sairam Martínez</b>Fundadora de Orensy</span></figcaption>
+    </figure>
+    <div class="who rv">
+      <h2 class="serif" data-en="About me">Quién soy</h2>
+      <p data-en="I&#x27;m Sairam: a medical student at UANL and a full stack developer. I work across the whole stack: backend, frontend, databases and artificial intelligence.">Soy Sairam: estudiante de Medicina en la UANL y full stack developer. Trabajo la tecnología de punta a punta: backend, frontend, bases de datos e inteligencia artificial.</p>
+      <p data-en="Something many agencies overlook is how much it costs a doctor to invest in marketing. Because I know the field from the inside, I help you boost your content and automate your processes, getting the best results at the lowest cost.">Algo que muchas agencias no toman en cuenta es lo que le cuesta a un médico invertir en su marketing. Como conozco el área desde adentro, te ayudo a impulsar tu contenido y a automatizar procesos, con los mejores resultados al más bajo costo.</p>
+      <div class="chips"><span data-en="Medicine">Medicina</span><span>Full stack</span><span>Python</span><span>Backend</span><span>Frontend</span><span data-en="AI &amp; automation">IA y automatización</span><span data-en="Content strategy">Estrategia de contenido</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.goals{background:var(--bg2)}
+.gg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.gl{list-style:none;margin:0;padding:0}
+.gl button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:center;min-height:60px;padding:10px 4px;border-bottom:1px solid #D8C6B5;font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.3vw,29px);color:#9A8170;transition:color .3s,padding .3s}
+.gl button:hover,.gl button[aria-selected=true]{color:var(--ink);padding-left:14px}
+.gl button svg{opacity:0;transition:opacity .3s,transform .3s;transform:translateX(-8px);color:var(--or)}
+.gl button[aria-selected=true] svg{opacity:1;transform:none}
+.gcard{position:relative;border-radius:14px;padding:clamp(28px,4vw,44px);min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;background:linear-gradient(180deg,rgba(30,20,8,0) 30%,rgba(30,20,8,.62)),#6B6A2A url(assets/56d4102defa0f19f0d7c546dbecc9a00.jpg) center 30%/cover;box-shadow:0 30px 60px rgba(74,45,25,.18);overflow:hidden}
+.gcard .num{position:absolute;top:18px;right:26px;font-size:110px;line-height:1;color:rgba(255,248,241,.55)}
+.gcard h3{font-size:clamp(28px,3vw,38px);margin:0;line-height:1.05;color:#FFF8F1}
+.gcard p{margin:0;color:#FBEFE3;font-size:17px;max-width:420px}
+.gcard .chips span{background:rgba(255,248,241,.18);border-color:rgba(255,248,241,.6);color:#FFF8F1;backdrop-filter:blur(6px)}
+.fade{animation:fd .5s}
+@media (min-width:861px) and (prefers-reduced-motion:no-preference){
+ .scrolly{padding:0 max(5vw,18px)}
+ .scrolly>.wrap{position:sticky;top:0;min-height:100vh;display:grid;align-content:center;padding:96px 0 40px}
+ #objetivos.scrolly{height:calc(100vh + 6*42vh)}
+ #proceso.scrolly{height:calc(100vh + 4*60vh)}
+ #proceso.scrolly>.wrap{padding-top:84px}
+}
+.prog{position:relative;height:3px;border-radius:3px;background:rgba(42,27,18,.1);margin-top:22px;overflow:hidden;max-width:420px}
+.prog i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,var(--pe),var(--or));border-radius:3px;transition:width .2s linear}
+.hint{font-size:13px;color:var(--mute);margin-top:10px}
+.revl>*{animation:revl .6s ease-out both}
+@keyframes revl{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (max-width:860px){.prog,.hint{display:none}}
+
+@keyframes fd{from{opacity:0;transform:translateY(10px)}}
+@media(max-width:860px){.gg{grid-template-columns:1fr}}
+</style>
+<section class="band goals scrolly" id="objetivos">
+  <div class="wrap gg">
+    <div class="rv">
+      <h2 class="serif" data-en="What do you want to achieve on social media?">¿Qué quieres lograr en redes?</h2>
+      <p class="sub" data-en="Pick a goal and I&#x27;ll show you how we work on it together.">Elige un objetivo y te cuento cómo lo trabajamos juntos.</p>
+      <ul class="gl" role="tablist" id="gl"></ul>
+      <div class="prog" aria-hidden="true"><i id="pg1"></i></div>
+    </div>
+    <div class="gcard rv" id="gcard" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.pr{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.glass{position:relative;border-radius:16px;padding:clamp(24px,4vw,48px);background:#F6A34E url(assets/a328f7ee13dcb3899dabf0677cfa7329.jpg) center/cover;box-shadow:0 30px 70px rgba(74,45,25,.14)}
+.stack{display:flex;flex-direction:column;max-width:460px;margin:0 auto}
+.tab{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 18px;border-radius:14px 14px 0 0;margin-bottom:-8px;padding-bottom:8px;font-size:16px;transition:transform .3s}
+.tab:hover{transform:translateY(-3px)}
+.tab svg{transition:transform .3s}
+.tab[aria-expanded=true] svg{transform:rotate(45deg)}
+.t1{background:var(--bl)}.t2{background:var(--or);color:#fff}.t3{background:var(--pe)}.t4{background:#F6D7C2}
+.panel{position:relative;background:var(--card);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.ph span{font-size:15px}
+.pl{display:flex;gap:6px}.pl i{font-style:normal;padding:3px 10px;border-radius:999px;background:#F9C29C;font-size:12px}
+.blur{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#F4C6C0}
+.blur img{width:100%;height:100%;object-fit:cover;display:block;animation:kb 9s ease-in-out infinite alternate}
+.blur::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(42,27,18,.35))}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-2%,-2%)}}
+.sc{position:absolute;inset:0;background:radial-gradient(60% 70% at 100% 0%,#FDE3D0,transparent 70%),radial-gradient(50% 60% at 0% 100%,#E3ECFC,transparent 70%),#FFF8F1;padding:5%;font-size:clamp(10px,1.4vw,13px);color:var(--ink)}
+.blur:has(.sc)::after{display:none}
+.sc *{animation-fill-mode:both}
+.sc .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:4%}
+.sc .hd b{font-weight:500}
+.sc .lbl{font-size:.85em;color:var(--mute)}
+.rp{position:absolute;right:8px;bottom:8px;z-index:3;all:unset;cursor:pointer;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;box-shadow:0 4px 12px rgba(74,45,25,.15)}
+.rp{position:absolute;right:8px;bottom:8px}
+.blur:hover .sc *{animation-play-state:paused}
+@keyframes sIn{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes pIn{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes fIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* estrategia */
+.st2{display:grid;grid-template-columns:30% 1fr;gap:5%;height:72%}
+.pil{display:flex;flex-direction:column;gap:8%}
+.pil span{padding:7% 9%;border-radius:999px;font-weight:500;opacity:0}
+.run .pil span{animation:sIn .5s ease-out}
+.run .pil span:nth-child(1){animation-delay:.3s}.run .pil span:nth-child(2){animation-delay:.6s}.run .pil span:nth-child(3){animation-delay:.9s}
+.c1{background:var(--pe)}.c2{background:var(--bl)}.c3{background:#F6D7C2}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;align-content:start}
+.cal i{display:block;aspect-ratio:1;border-radius:4px;background:rgba(42,27,18,.06);position:relative;overflow:hidden}
+.cal i b{position:absolute;inset:0;border-radius:4px;opacity:0}
+.run .cal i b{animation:pIn .35s cubic-bezier(.3,1.5,.5,1)}
+.ok{position:absolute;right:6%;bottom:8%;display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--ink);color:#FFF8F1;opacity:0}
+.run .ok{animation:fIn .5s 4.2s ease-out}
+/* produccion */
+.pr3 .prm{display:flex;align-items:center;gap:8px;padding:3% 4%;border-radius:10px;background:#fff;box-shadow:0 6px 16px rgba(74,45,25,.08)}
+.prm .tx{white-space:nowrap;overflow:hidden;width:0;border-right:2px solid var(--or)}
+.run .prm .tx{animation:typ 2s steps(38) .3s forwards,blink .7s step-end infinite}
+@keyframes typ{to{width:24ch}}
+@keyframes blink{50%{border-color:transparent}}
+.spk{color:var(--or);flex:none}
+.run .spk{animation:pIn .5s 2.3s,spin 2s 2.3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;margin-top:5%}
+.cd{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:linear-gradient(100deg,#F1E8DE 30%,#FFF8F1 50%,#F1E8DE 70%);background-size:300% 100%;opacity:0;box-shadow:0 8px 18px rgba(74,45,25,.12)}
+.run .cd{animation:fIn .4s 2.4s,shim 1.2s 2.4s linear infinite}
+@keyframes shim{to{background-position:-150% 0}}
+.cd img{width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.15)}
+.run .cd:nth-child(1) img{animation:rev .7s 3.3s forwards}.run .cd:nth-child(2) img{animation:rev .7s 3.6s forwards}.run .cd:nth-child(3) img{animation:rev .7s 3.9s forwards}
+@keyframes rev{to{opacity:1;transform:none}}
+.done{position:absolute;left:5%;bottom:7%;padding:5px 11px;border-radius:999px;background:var(--pe);opacity:0}
+.run .done{animation:fIn .5s 4.6s}
+/* medicion */
+.ms{display:grid;grid-template-columns:1.5fr 1fr;gap:5%;height:70%}
+.ch{position:relative;background:#fff;border-radius:10px;padding:4%;box-shadow:0 6px 16px rgba(74,45,25,.08)}
+.ch svg{width:100%;height:100%;overflow:visible}
+.ln{stroke-dasharray:400;stroke-dashoffset:400}
+.run .ln{animation:draw 2.6s .4s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ar{opacity:0}.run .ar{animation:fIn 1s 1.6s forwards}
+.dt{opacity:0}.run .dt{animation:pIn .4s 3s forwards}
+.mt{display:flex;flex-direction:column;gap:7%}
+.mt div{background:#fff;border-radius:8px;padding:6% 8%;box-shadow:0 6px 16px rgba(74,45,25,.08)}
+.mt span{display:flex;justify-content:space-between}
+.mt em{font-style:normal;color:#2F7A4B}
+.br{height:5px;border-radius:5px;background:#F1E8DE;margin-top:6%;overflow:hidden}
+.br i{display:block;height:100%;width:0;border-radius:5px;background:linear-gradient(90deg,var(--pe),var(--or))}
+.run .br i{animation:grow 1.6s ease-out forwards}
+.run .mt div:nth-child(1) .br i{animation-delay:.8s}.run .mt div:nth-child(2) .br i{animation-delay:1.2s}.run .mt div:nth-child(3) .br i{animation-delay:1.6s}
+@keyframes grow{to{width:var(--w)}}
+.ins{position:absolute;left:5%;bottom:6%;display:flex;gap:6px;align-items:center;padding:5px 11px;border-radius:999px;background:var(--ink);color:#FFF8F1;opacity:0}
+.run .ins{animation:fIn .5s 3.6s}
+.ej{position:absolute;right:50px;bottom:4px;font-size:.75em;color:var(--mute)}
+.dg{display:grid;grid-template-columns:42% 1fr;gap:5%;height:76%}
+.ig{position:relative;background:#fff;border-radius:10px;padding:6%;box-shadow:0 6px 16px rgba(74,45,25,.1);overflow:hidden;display:flex;flex-direction:column;gap:6%}
+.ig .pf{display:flex;align-items:center;gap:6px}
+.ig .pf i{width:22%;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#F9C29C,#E57A3C);flex:none}
+.ig .pf span{display:block;height:6px;border-radius:4px;background:#EADFD4;margin:3px 0}
+.ig .gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.ig .gr img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:2px}
+.scan{position:absolute;left:0;right:0;height:22%;top:-25%;background:linear-gradient(180deg,transparent,rgba(191,211,250,.55),transparent);border-bottom:2px solid #7EA0E8}
+.run .scan{animation:scan 2.4s .3s ease-in-out 2 alternate}
+@keyframes scan{to{top:100%}}
+.mk{position:absolute;width:20%;aspect-ratio:1;border:2px solid var(--or);border-radius:4px;opacity:0}
+.run .mk{animation:pIn .35s forwards}
+.cl{display:flex;flex-direction:column;gap:3%;justify-content:flex-start}
+.cl div{display:flex;align-items:center;gap:8px;background:#fff;border-radius:8px;padding:3% 5%;line-height:1.2;box-shadow:0 6px 14px rgba(74,45,25,.07);opacity:0}
+.run .cl div{animation:sIn .45s forwards}
+.cl b{font-weight:500;flex:1}
+.cl em{font-style:normal;font-size:.82em;padding:2px 8px;border-radius:999px}
+.cl .bd{background:#FDE3D0}.cl .gd{background:#DDEFD9}
+.cl svg{flex:none;color:#2F7A4B}
+
+.g3{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5%;height:80%;align-items:center}
+.pcol{display:flex;flex-direction:column;gap:7px;min-height:0}
+.tg{align-self:flex-start;padding:3px 9px;border-radius:999px;background:var(--bl);font-size:.85em;font-weight:500}
+.ptx{margin:0;background:#fff;border-radius:10px;padding:8px 10px;font-family:ui-monospace,Menlo,monospace;font-size:.86em;line-height:1.45;color:#3A2A20;box-shadow:0 6px 16px rgba(74,45,25,.08)}
+.ptx span{opacity:0}
+.run .ptx span{animation:fIn .25s forwards}
+.mch{display:flex;flex-wrap:wrap;gap:5px}.mch span{padding:2px 8px;border-radius:999px;border:1px solid #D8C6B5;font-size:.8em;opacity:0}
+.run .mch span{animation:fIn .4s forwards}
+.dir{align-self:flex-start;padding:3px 10px;border-radius:999px;background:var(--ink);color:#FFF8F1;font-size:.82em;opacity:0}
+.run .dir{animation:fIn .5s 4.4s forwards}
+.p9{position:relative;height:100%;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:linear-gradient(100deg,#F1E8DE 30%,#FFF8F1 50%,#F1E8DE 70%);background-size:300% 100%;box-shadow:0 14px 30px rgba(74,45,25,.22);transform:rotate(3deg)}
+.run .p9{animation:shim 1.2s linear infinite}
+.p9 img{width:100%;height:100%;object-fit:cover;opacity:0;filter:blur(14px);transform:scale(1.1)}
+.run .p9 img{animation:dev 1.2s 3s forwards}
+@keyframes dev{to{opacity:1;filter:none;transform:none}}
+.p9 .gen{position:absolute;left:50%;top:50%;translate:-50% -50%;display:flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.9);font-size:.78em;white-space:nowrap}
+.run .p9 .gen{animation:fOut .3s 3.1s forwards}
+@keyframes fOut{to{opacity:0}}
+.gen svg{color:var(--or)}.run .gen svg{animation:spin 1.6s linear infinite}
+.dots{position:absolute;left:5%;bottom:6%;display:flex;gap:6px}
+.dots button{all:unset;cursor:pointer;width:22px;height:22px;display:grid;place-items:center}
+.dots button i{width:7px;height:7px;border-radius:50%;background:#D8C6B5}
+.dots button[aria-current=true] i{background:var(--or);width:18px;border-radius:4px}
+
+@media (prefers-reduced-motion:reduce){.sc *{opacity:1!important}.prm .tx{width:auto!important}.ln{stroke-dashoffset:0!important}.br i{width:var(--w)!important}.cd img,.p9 img{opacity:1!important;transform:none!important;filter:none!important}.p9 .gen{display:none}}
+
+.panel h3{font-size:clamp(24px,2.4vw,30px);line-height:1.12;margin:0}
+.panel p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.pr{grid-template-columns:1fr}}
+</style>
+<section class="band scrolly" id="proceso">
+  <div class="wrap pr">
+    <div class="rv">
+      <h2 class="serif" data-en="How I work">Cómo trabajo</h2>
+      <p class="sub" data-en="Everything over video calls and WhatsApp, wherever you are. Keep scrolling to go through each step.">Todo por videollamada y WhatsApp, estés donde estés. Sigue bajando para recorrer cada paso.</p>
+      <div class="prog" aria-hidden="true"><i id="pg2"></i></div>
+    </div>
+    <div class="glass rv">
+      <div class="stack" id="stack"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--bg2);overflow:hidden}
+.wh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.flt{display:flex;gap:8px;flex-wrap:wrap}
+.flt button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #D8C6B5;color:var(--mute);font-size:15px;display:inline-flex;align-items:center;gap:8px;transition:all .25s;background:rgba(255,248,241,.6)}
+.flt button:hover{color:var(--ink)}
+.flt button[aria-pressed=true]{background:var(--ink);color:#FFF8F1;border-color:var(--ink)}
+.flt img{width:22px;height:22px;object-fit:contain;background:#fff;border-radius:50%;padding:2px}
+.table{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:48px;padding:10px 0 40px}
+.pc{all:unset;cursor:zoom-in;position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 18px 40px rgba(74,45,25,.16);transform:translateY(var(--y)) rotate(var(--r));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,opacity .5s,filter .5s}
+.pc img{width:100%;height:100%;object-fit:cover;display:block}
+.pc:hover,.pc:focus-visible{transform:translateY(calc(var(--y) - 10px)) rotate(0) scale(1.08);z-index:5;box-shadow:0 34px 60px rgba(74,45,25,.28)}
+.pc.dim{opacity:.18;filter:grayscale(1);transform:translateY(var(--y)) rotate(var(--r)) scale(.92)}
+.pc .lb{position:absolute;left:8px;bottom:8px;padding:4px 9px;border-radius:999px;background:rgba(255,248,241,.92);font-size:11px;opacity:0;transform:translateY(6px);transition:all .3s}
+.pc:hover .lb,.pc:focus-visible .lb{opacity:1;transform:none}
+.table .rv{transition-delay:var(--dl)}
+.logos{display:flex;justify-content:center;gap:clamp(16px,4vw,48px);flex-wrap:wrap;margin-top:10px}
+.logos div{width:180px;height:90px;background:#fff;border-radius:12px;display:grid;place-items:center;box-shadow:0 10px 24px rgba(74,45,25,.08)}
+.logos img{width:140px;height:60px;object-fit:contain}
+@media(max-width:900px){.table{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.table{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lbx{position:fixed;inset:0;z-index:50;background:rgba(42,27,18,.7);backdrop-filter:blur(8px);display:none;place-items:center;padding:24px}
+.lbx.on{display:grid;animation:fd .3s}
+.lbx img{max-width:min(92vw,560px);max-height:86vh;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.lbx button{all:unset;cursor:pointer;position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;background:rgba(255,248,241,.9);display:grid;place-items:center;color:var(--ink)}
+</style>
+<section class="band work" id="trabajo">
+  <div class="wrap">
+    <div class="wh rv">
+      <div><h2 class="serif" data-en="Pieces I&#x27;ve designed">Piezas que ya diseñé</h2><p class="sub" style="margin:0" data-en="Real content I produced with AI for health and aesthetics clinics. Tap a piece to see it larger.">Contenido real que produje con IA para clínicas de salud y estética. Toca una pieza para verla en grande.</p></div>
+      <div class="flt" id="flt" aria-label="Filtrar por marca"></div>
+    </div>
+    <div class="table" id="table"></div>
+    <div class="logos rv" id="logos"></div>
+  </div>
+</section>
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Vista ampliada"><img id="lbi" alt=""><button id="lbc" aria-label="Cerrar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+
+<style>
+.webs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:44px;align-items:start}
+.bw{display:block;text-decoration:none;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 24px 50px rgba(74,45,25,.16);transform:translateY(var(--y)) rotate(var(--r));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.bw:hover,.bw:focus-visible{transform:translateY(calc(var(--y) - 8px)) rotate(0) scale(1.03);box-shadow:0 36px 70px rgba(74,45,25,.26)}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#F3ECE4;border-bottom:1px solid var(--ln)}
+.bar i{width:9px;height:9px;border-radius:50%;background:#E3D0BF}
+.bar i:nth-child(1){background:#F4A08A}.bar i:nth-child(2){background:#F7C98A}.bar i:nth-child(3){background:#B9D9A8}
+.bar span{flex:1;margin-left:8px;padding:4px 10px;border-radius:999px;background:#fff;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bw video{display:block;width:100%;aspect-ratio:1280/738;object-fit:cover;object-position:top;background:#F1E8DE}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px}
+.cap b{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:22px}
+.cap small{display:block;color:var(--mute);font-size:13px}
+.cap svg{flex:none;color:var(--or)}
+@media(max-width:900px){.webs{grid-template-columns:minmax(0,1fr)}.bw{--y:0px!important}}
+</style>
+<section class="band" id="webs">
+  <div class="wrap">
+    <h2 class="serif rv" data-en="Websites I&#x27;ve built">Páginas web que desarrollé</h2>
+    <p class="sub rv" data-en="Beyond content, I design and code complete websites. Tap one to visit it.">Además de contenido, diseño y programo sitios completos. Toca uno para visitarlo.</p>
+    <div class="webs">
+      <a class="bw rv" href="https://glpsolutions.com.mx" style="--r:-2deg;--y:0px"><div class="bar"><i></i><i></i><i></i><span>glpsolutions.com.mx</span></div><video src="assets/4415c4e7291923b133a9fd0568d696ea.mp4" autoplay muted loop playsinline aria-label="Recorrido por el sitio de GLP Solutions"></video><div class="cap"><div><b>GLP Solutions</b><small data-en="Store and weight-management programs">Tienda y protocolos de control de peso</small></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></div></a>
+      <a class="bw rv" href="https://sailab.com.mx" style="--r:1.5deg;--y:48px"><div class="bar"><i></i><i></i><i></i><span>sailab.com.mx</span></div><video src="assets/90a3b6bb1aa7129716d7cb54942ee829.mp4" autoplay muted loop playsinline aria-label="Recorrido por el sitio de s.ai lab"></video><div class="cap"><div><b>s.ai lab</b><small data-en="Study platform for medical students">Plataforma de estudio para medicina</small></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></div></a>
+      <a class="bw rv" href="https://allere.mx" style="--r:-1deg;--y:12px"><div class="bar"><i></i><i></i><i></i><span>allere.mx</span></div><video src="assets/6d2c42e82b5a0bea60b6435b239cc606.mp4" autoplay muted loop playsinline aria-label="Recorrido por el sitio de Allere"></video><div class="cap"><div><b>Allere</b><small data-en="Aesthetic medicine clinic">Clínica de medicina estética</small></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></div></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.end{position:relative;overflow:hidden}
+.ec{position:relative;overflow:hidden;max-width:1000px;margin:0 auto;border-radius:20px;padding:clamp(40px,6vw,80px) clamp(22px,5vw,64px);text-align:center;background:#3A2410 url(assets/2df790946e289af85791944153a988b3.jpg) center/cover;box-shadow:0 30px 70px rgba(74,45,25,.22);isolation:isolate}
+.ec::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 70% at 50% 45%,rgba(30,16,6,.45),rgba(30,16,6,.25))}
+.ec h2{color:#FFF8F1}.ec p{color:#FBE6D4!important}
+.ec .bp{background:#FFF8F1;color:var(--ink)}.ec .bp:hover{background:#fff}
+.ec .bo{background:rgba(255,248,241,.12);border-color:rgba(255,248,241,.7);color:#FFF8F1;backdrop-filter:blur(6px)}.ec .bo:hover{background:rgba(255,248,241,.24)}
+.ring{display:block;margin:0 auto 28px;width:96px;height:96px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 30px rgba(255,214,170,.95),inset 0 0 22px rgba(255,214,170,.7);animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.ec h2{font-size:clamp(34px,5vw,64px);max-width:820px;margin:0 auto 14px}
+.ec p{color:var(--mute);font-size:18px;margin:0 auto 30px;max-width:520px}
+.ec .btns{justify-content:center}
+.ct{margin-top:24px!important;font-size:15px!important}
+footer{padding:clamp(36px,5vw,56px) max(5vw,18px);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;color:var(--mute);font-size:15px;border-top:1px solid var(--ln);max-width:1240px;margin:0 auto}
+.fc{display:flex;flex-direction:column;gap:6px}.fc b{font-size:22px;color:var(--ink)}.fc small{font-size:13px;color:#9A8170}.fc a{text-decoration:none;color:var(--ink)}.fc a:hover{color:var(--or)}.fig{display:inline-flex;align-items:center;gap:6px}.fe{justify-content:flex-end}
+</style>
+<section class="band end" id="contacto">
+  <div class="ec rv">
+    <span class="ring" aria-hidden="true"></span>
+    <h2 class="serif" data-en="Grow your account with strategy + AI">Haz crecer tu cuenta con estrategia + IA</h2>
+    <p data-en="Message me and we&#x27;ll start with an audit of your account.">Escríbeme y empezamos con un diagnóstico de tu cuenta.</p>
+    <div class="btns">
+      <a class="btn bp" href="https://wa.me/528110094890">WhatsApp 81 1009 4890</a>
+      <a class="btn bo" href="https://instagram.com/sairammg"><svg class="igi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram @sairammg</a>
+    </div>
+  </div>
+</section>
+<footer class="ft">
+  <div class="fc"><b class="serif">Sairam Martínez Granados</b><span data-en="Full stack developer · Content strategy with AI">Full stack developer · Estrategia de contenido con IA</span></div>
+  <div class="fc"><small data-en="Location">Ubicación</small><span>Monterrey, Nuevo León, México</span><span data-en="Working remotely with clients anywhere">Trabajo a distancia con clientes de cualquier lugar</span></div>
+  <div class="fc"><small data-en="Contact">Contacto</small><a href="https://wa.me/528110094890">WhatsApp 81 1009 4890</a><a href="https://instagram.com/sairammg" class="fig"><svg class="igi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>@sairammg</a></div>
+  <div class="fc fe"><small>© 2026 SairamDev</small></div>
+</footer>
+
+<script>
+{
+const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const PNG=['2d25b10e7eb1f7349ad2f34727133e02','aae2c6d8655503a3b0551b26ae5215fb','ea8a595dc546bd34cda0c69de76f32ef'];
+const U=id=>'assets/'+id+(PNG.includes(id)?'.png':'.jpg');
+let lang='es';try{if(localStorage.getItem('lang')==='en')lang='en'}catch(e){}
+const t=(es,en)=>lang==='en'?en:es;
+const h=document.getElementById('h1');
+h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="w"><span style="animation-delay:${.15+i*.12}s">${w}</span></span>`).join(' ');
+
+const mqT=[['Más seguidores','More followers'],['Alcance','Reach'],['Contenido con IA','AI content'],['Estrategia','Strategy'],['Comunidad','Community'],['Engagement','Engagement'],['Marca','Brand'],['Al mejor costo','Best value'],['100% remoto','100% remote']];
+function renderMq(){const m=mqT.map(x=>t(x[0],x[1]));document.getElementById('mqt').innerHTML=[...m,...m].map(x=>`<span>${x}</span>`).join('')}
+
+const big=document.getElementById('big');let wds=[];
+const bigT=['Te doy una estrategia de contenido a distancia que hará crecer tus seguidores, aplicando IA al mejor costo.','I give you a remote content strategy that grows your followers, using AI at the best possible cost.'];
+function renderBig(){big.innerHTML=t(bigT[0],bigT[1]).split(' ').map(w=>`<span class="wd">${w}</span>`).join(' ');wds=[...big.querySelectorAll('.wd')];lightWords()}
+function lightWords(){const r=big.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.9-r.top)/(r.height+vh*.4)));const n=R?wds.length:Math.round(p*wds.length);wds.forEach((w,i)=>w.classList.toggle('on',i<n))}
+
+const goals=[
+ [['Más seguidores','More followers'],['Contenido pensado para que te encuentren y te sigan: formatos que el algoritmo empuja y temas que tu público busca.','Content made to be found and followed: formats the algorithm pushes and topics your audience searches for.'],[['Reels','Reels'],['Carruseles','Carousels'],['Tendencias','Trends']]],
+ [['Alcance','Reach'],['Calendario con constancia y piezas hechas para compartir, así tu cuenta llega a gente que aún no te conoce.','A consistent calendar and shareable pieces, so your account reaches people who don\'t know you yet.'],[['Calendario','Calendar'],['Hashtags','Hashtags'],['Colaboraciones','Collabs']]],
+ [['Engagement','Engagement'],['Preguntas, dinámicas e historias que hacen que tu comunidad comente, guarde y responda.','Questions, activities and stories that get your community commenting, saving and replying.'],[['Historias','Stories'],['Encuestas','Polls'],['Respuestas','Replies']]],
+ [['Consistencia','Consistency'],['La IA acelera la producción para que publiques siempre, sin quemarte ni pagar de más.','AI speeds up production so you always post, without burning out or overpaying.'],[['Producción con IA','AI production'],['Plantillas','Templates'],['Lotes','Batches']]],
+ [['Autoridad','Authority'],['Contenido educativo con respaldo: te posicionas como referente en lo que haces.','Evidence-based educational content that positions you as a reference in your field.'],[['Educativo','Educational'],['Datos','Data'],['Tu voz','Your voice']]],
+ [['Clientes','Clients'],['Llamados a la acción claros y un camino directo de la publicación a tu WhatsApp.','Clear calls to action and a direct path from each post to your WhatsApp.'],[['CTA','CTA'],['Mensajes','Messages'],['Seguimiento','Follow-up']]]];
+const gl=document.getElementById('gl'),gc=document.getElementById('gcard');let curG=0;
+const L=x=>t(x[0],x[1]);
+function renderGoals(){gl.innerHTML=goals.map((g,i)=>`<li><button role="tab" aria-selected="${i===curG}" data-i="${i}">${L(g[0])}<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></li>`).join('');showGoal(curG)}
+function showGoal(i){curG=i;const g=goals[i];gl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.i==i));gc.classList.remove('revl');void gc.offsetWidth;gc.classList.add('revl');gc.innerHTML=`<span class="num serif" aria-hidden="true">0${i+1}</span><h3 class="serif">${L(g[0])}</h3><p>${L(g[1])}</p><div class="chips">${g[2].map(c=>`<span>${L(c)}</span>`).join('')}</div>`}
+gl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showGoal(+b.dataset.i)});
+gl.addEventListener('mouseover',e=>{const b=e.target.closest('button');if(b&&matchMedia('(hover:hover)').matches)showGoal(+b.dataset.i)});
+
+const steps=[
+ [['Diagnóstico','Audit'],['Reviso tu cuenta, tu público y tu competencia para saber desde dónde partimos.','I review your account, your audience and your competitors to see where we\'re starting from.'],['Semana 1','Week 1']],
+ [['Estrategia','Strategy'],['Definimos pilares de contenido, calendario y los formatos que sí hacen crecer.','We define content pillars, a calendar and the formats that actually drive growth.'],['Semana 1–2','Weeks 1–2']],
+ [['Producción creativa propia + IA','Original creative production + AI'],['Yo dirijo la idea, escribo el prompt y retoco cada pieza: la IA acelera, el criterio es mío. Más contenido en menos tiempo, a menor costo.','I direct the idea, write the prompt and refine every piece: AI speeds things up, the judgment is mine. More content in less time, at a lower cost.'],['Cada semana','Every week']],
+ [['Medición','Measurement'],['Revisamos resultados cada mes y ajustamos lo que haga falta.','We review results every month and adjust whatever needs it.'],['Cada mes','Every month']]];
+const stack=document.getElementById('stack');let curS=0;
+const P=['a0890e1179ced050683d34eccf4311f7','9535eb85d678eb9e012b650b6a6bd541','5b9aea6f8e322137c8ed676bcc8645e5'];
+const chk='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>';
+const pc=['var(--pe)','var(--bl)','#F6D7C2'];
+const plan=[0,1,-1,2,0,-1,1, 2,-1,0,1,-1,0,2, 1,0,-1,2,1,-1,0, -1,2,1,0,-1,2,1];
+const ej=()=>`<span class="ej">${t('Ejemplo ilustrativo','Illustrative example')}</span>`;
+function scene(i){
+ if(i===0){const g=['a48c4b1d1477b1df1f59d429c0b2ff56','17981e24583905f1ff2c25835d0cd74c','49b348044448111b0583e4c3ad2287e2','9535eb85d678eb9e012b650b6a6bd541','3f3563e362b405657444baacc9926949','64b379a35787fd7796b335ab48dc35fd'];
+  const it=[[['Bio y perfil','Bio & profile'],['Mejorar','Improve'],'bd'],[['Constancia','Consistency'],['Mejorar','Improve'],'bd'],[['Formatos que funcionan','Formats that work'],['Reels','Reels'],'gd'],[['Tu público','Your audience'],['Definido','Defined'],'gd'],[['Competencia','Competitors'],['Revisada','Reviewed'],'gd']];
+  return `<div class="sc"><div class="hd"><b>${t('Auditoría de tu cuenta','Account audit')}</b><span class="lbl">Instagram</span></div><div class="dg"><div class="ig"><div class="pf"><i></i><div style="flex:1"><span style="width:70%"></span><span style="width:45%"></span></div></div><div class="gr">${g.map(x=>`<img src="${U(x)}" alt="">`).join('')}</div><span class="scan"></span><span class="mk" style="left:6%;top:12%;width:88%;aspect-ratio:auto;height:20%;animation-delay:1.4s"></span><span class="mk" style="left:38%;top:42%;animation-delay:2.4s"></span></div><div class="cl">${it.map((x,k)=>`<div style="animation-delay:${(1+k*.55).toFixed(2)}s">${x[2]==='gd'?chk:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E57A3C" stroke-width="2.5" aria-hidden="true"><path d="M12 8v5M12 16.5v.5"/></svg>'}<b>${L(x[0])}</b><em class="${x[2]}">${L(x[1])}</em></div>`).join('')}</div></div>${ej()}</div>`}
+ if(i===1){let k=0;return `<div class="sc"><div class="hd"><b>${t('Plan de contenido · Mes 1','Content plan · Month 1')}</b><span class="lbl">${t('Pilares + calendario','Pillars + calendar')}</span></div><div class="st2"><div class="pil"><span class="c1">${t('Educativo','Educational')}</span><span class="c2">${t('Producto','Product')}</span><span class="c3">${t('Comunidad','Community')}</span></div><div class="cal">${plan.map(p=>`<i>${p<0?'':`<b style="background:${pc[p]};animation-delay:${(1.2+(k++)*.13).toFixed(2)}s"></b>`}</i>`).join('')}</div></div><span class="ok">${chk}${t('Calendario listo','Calendar ready')}</span></div>`}
+ if(i===2)return scene2(0);
+ if(i===3)return `<div class="sc"><div class="hd"><b>${t('Reporte del mes','Monthly report')}</b><span class="lbl">${t('Seguidores','Followers')}</span></div><div class="ms"><div class="ch"><svg viewBox="0 0 200 110" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F7B58A" stop-opacity=".55"/><stop offset="1" stop-color="#F7B58A" stop-opacity="0"/></linearGradient></defs><path class="ar" d="M0 95 L30 88 L60 90 L90 72 L120 66 L150 44 L180 30 L200 18 L200 110 L0 110Z" fill="url(#ga)"/><path class="ln" d="M0 95 L30 88 L60 90 L90 72 L120 66 L150 44 L180 30 L200 18" fill="none" stroke="#E57A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><circle class="dt" cx="200" cy="18" r="5" fill="#E57A3C"/></svg></div><div class="mt"><div><span>${t('Alcance','Reach')}<em>▲</em></span><div class="br"><i style="--w:82%"></i></div></div><div><span>${t('Guardados','Saves')}<em>▲</em></span><div class="br"><i style="--w:64%"></i></div></div><div><span>${t('Mensajes','Messages')}<em>▲</em></span><div class="br"><i style="--w:48%"></i></div></div></div></div><span class="ins">${chk}${t('Ajuste: más reels educativos','Tweak: more educational reels')}</span>${ej()}</div>`;
+ return '';
+}
+const frames=[
+ ['67acb50ff6d46c5d1ea01bab8d7aba27','Editorial close-up of a woman holding a ribbed coupe glass filled with syringes wearing tiny Santa hats, soft taupe backdrop, warm film grain, holiday campaign for a metabolic care clinic, 9:16',[['Story','Story'],['Campaña navideña','Holiday campaign']]],
+ ['9535eb85d678eb9e012b650b6a6bd541','Clean beauty macro of glowing dewy skin, soft daylight, minimalist cream palette, educational post about PDRN for an aesthetic medicine clinic, 4:5',[['Post','Post'],['Educativo','Educational']]],
+ ['6c4e83b7d1e69ebe64a7cfc46db1cdad','Close-up of natural lip enhancement, soft-focus studio light, lilac and nude tones, premium plastic surgery brand, subtle and elegant, 4:5',[['Post','Post'],['Procedimiento','Procedure']]]];
+let fr=0;
+function scene2(f){const x=frames[f];let w=0;
+ return `<div class="sc"><div class="hd"><b>${L(steps[2][0])}</b><span class="lbl">Frame ${f+1} ${t('de','of')} 3</span></div><div class="g3"><div class="pcol"><span class="tg">Prompt</span><p class="ptx">${x[1].split(' ').map(z=>`<span style="animation-delay:${(.3+(w++)*.07).toFixed(2)}s">${z}</span>`).join(' ')}</p><div class="mch">${[t('Medicina estética','Aesthetic medicine'),...x[2].map(L)].map((c,k)=>`<span style="animation-delay:${(2.4+k*.15).toFixed(2)}s">${c}</span>`).join('')}</div><span class="dir">${t('Dirección creativa: Sairam','Creative direction: Sairam')}</span></div><div class="p9"><img src="${U(x[0])}" alt=""><span class="gen"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg>${t('Generando…','Generating…')}</span></div></div><div class="dots">${frames.map((_,k)=>`<button data-f="${k}" aria-label="Frame ${k+1}" aria-current="${k===f}"><i></i></button>`).join('')}</div></div>`}
+function setFrame(box,f){fr=f;box.querySelector('.sc').outerHTML=scene2(f);play(box)}
+let loopT;
+function play(box){const sc=box.querySelector('.sc');if(!sc)return;sc.classList.remove('run');void sc.offsetWidth;sc.classList.add('run')}
+function showStep(i){curS=i;const s=steps[i];clearInterval(loopT);
+ stack.innerHTML=steps.map((x,k)=>`<button class="tab t${k+1}" aria-expanded="${k===i}" data-i="${k}"><span>${L(x[0])}</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>`).join('')+`<div class="panel"><div class="ph"><span>${t('Paso','Step')} ${i+1} ${t('de','of')} 4</span><div class="pl"><i>${t('100% remoto','100% remote')}</i><i>${L(s[2])}</i></div></div><div class="blur">${scene(i)}<button class="rp" aria-label="${t('Repetir animación','Replay animation')}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M20 10a8 8 0 0 0-14-4L4 10M4 14a8 8 0 0 0 14 4l2-4"/></svg></button></div><h3 class="serif">${L(s[0])}</h3><p>${L(s[1])}</p></div>`;
+ const box=stack.querySelector('.blur');const pn=stack.querySelector('.panel');pn.classList.add('revl');
+ if(i===2){fr=0;box.addEventListener('click',e=>{const d=e.target.closest('[data-f]');if(d){clearInterval(loopT);setFrame(box,+d.dataset.f)}})}
+ play(box);if(!R)loopT=setInterval(()=>{if(box.matches(':hover'))return;if(i===2)setFrame(box,(fr+1)%3);else play(box)},i===2?6500:7500);box.querySelector('.rp').onclick=()=>play(box);
+}
+stack.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)showStep(+b.dataset.i)});
+
+const brands=[
+ {k:'glp',n:'GLP Solutions',l:'2d25b10e7eb1f7349ad2f34727133e02',p:['17981e24583905f1ff2c25835d0cd74c','a0890e1179ced050683d34eccf4311f7','3f3563e362b405657444baacc9926949','3c0807fb5b2af00092cc814de4542485','faee97482df33d6bdefe350ac4f63e88','b7bc27f4a300d48c12ae209921872105']},
+ {k:'gov',n:'Govea Cirugía Plástica',l:'ea8a595dc546bd34cda0c69de76f32ef',p:['a48c4b1d1477b1df1f59d429c0b2ff56','6c4e83b7d1e69ebe64a7cfc46db1cdad','5b9aea6f8e322137c8ed676bcc8645e5','ad257147ef29e420e6d6431d4f11bcad','64b379a35787fd7796b335ab48dc35fd','268d4b1cdaea3ce4711b662beeced86d']},
+ {k:'all',n:'Allere',l:'aae2c6d8655503a3b0551b26ae5215fb',p:['c4e03982441df44c384f4e0e0cd80c11','9535eb85d678eb9e012b650b6a6bd541','4dc1a547bb5ddd6142bd9151eb4f9025','49b348044448111b0583e4c3ad2287e2','50a6e259256aef006673e131101ef4ce','5dda80f77745d27f1a6910ddc2e86b18']}];
+const all=[];for(let i=0;i<6;i++)brands.forEach(b=>all.push({...b,img:b.p[i]}));
+const rot=[-6,4,-2,7,-4,3,5,-7,2,-3,6,-5,-3,6,-6,2,-4,5];
+const off=[0,40,-10,60,10,30,50,0,70,20,-10,40,10,60,0,30,50,-5];
+document.getElementById('table').innerHTML=all.map((x,i)=>`<div class="rv" style="--dl:${(i%6)*.06}s"><button class="pc" data-k="${x.k}" data-src="${U(x.img)}" style="--r:${rot[i]}deg;--y:${off[i]}px" aria-label="${x.n}"><img src="${U(x.img)}" alt="${x.n}" loading="lazy"><span class="lb">${x.n}</span></button></div>`).join('');
+const flt=document.getElementById('flt');let curF='';
+function renderFlt(){flt.innerHTML=`<button aria-pressed="${curF===''}" data-k="">${t('Todas','All')}</button>`+brands.map(b=>`<button aria-pressed="${curF===b.k}" data-k="${b.k}"><img src="${U(b.l)}" alt="">${b.n}</button>`).join('')}
+flt.addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;curF=x.dataset.k;flt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===x));document.querySelectorAll('.pc').forEach(p=>p.classList.toggle('dim',!!curF&&p.dataset.k!==curF))});
+document.getElementById('logos').innerHTML=brands.map(b=>`<div><img src="${U(b.l)}" alt="${b.n}"></div>`).join('');
+
+const lbx=document.getElementById('lbx'),lbi=document.getElementById('lbi');
+document.getElementById('table').addEventListener('click',e=>{const x=e.target.closest('.pc');if(!x)return;lbi.src=x.dataset.src;lbi.alt=x.querySelector('img').alt;lbx.classList.add('on');document.getElementById('lbc').focus()});
+const closeL=()=>lbx.classList.remove('on');
+document.getElementById('lbc').onclick=closeL;lbx.addEventListener('click',e=>{if(e.target===lbx)closeL()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeL()});
+
+// idioma
+const stat=[...document.querySelectorAll('[data-en]')];stat.forEach(el=>el.dataset.es=el.innerHTML);
+const lng=document.getElementById('lng');
+function applyLang(){
+ document.documentElement.lang=lang;
+ stat.forEach(el=>el.innerHTML=lang==='en'?el.dataset.en:el.dataset.es);
+ lng.textContent=lang==='en'?'ES':'EN';lng.setAttribute('aria-label',lang==='en'?'Cambiar a español':'Switch to English');
+ renderMq();renderBig();renderGoals();renderFlt();showStep(curS);
+}
+lng.addEventListener('click',()=>{lang=lang==='en'?'es':'en';try{localStorage.setItem('lang',lang)}catch(e){}applyLang()});
+applyLang();
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const nav=document.getElementById('nav'),col=document.getElementById('col'),fls=[...col.querySelectorAll('.fl')];
+const sg=document.getElementById('objetivos'),sp=document.getElementById('proceso'),pg1=document.getElementById('pg1'),pg2=document.getElementById('pg2');
+const scrollyOn=()=>matchMedia('(min-width:861px) and (prefers-reduced-motion:no-preference)').matches;
+function prog(el){const r=el.getBoundingClientRect(),d=r.height-innerHeight;return d>0?Math.min(1,Math.max(0,-r.top/d)):0}
+function onScroll(){nav.classList.toggle('s',scrollY>30);lightWords();
+ if(!scrollyOn())return;
+ const a=prog(sg);pg1.style.width=(a*100)+'%';const gi=Math.min(5,Math.floor(a*6));if(gi!==curG)showGoal(gi);
+ const b=prog(sp);pg2.style.width=(b*100)+'%';const si=Math.min(3,Math.floor(b*4));if(si!==curS)showStep(si);
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+if(!R&&matchMedia('(hover:hover)').matches){
+ col.addEventListener('mousemove',e=>{const r=col.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;fls.forEach(f=>{const d=+f.dataset.d;f.style.translate=`${x*d}px ${y*d}px`})});
+ col.addEventListener('mouseleave',()=>fls.forEach(f=>f.style.translate=''));
+ fls.forEach(f=>f.style.transition='translate .6s cubic-bezier(.2,.8,.2,1)');
+}
+}
+</script>
+</body>
+</html>
